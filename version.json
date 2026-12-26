@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.9",
-  "notes": "Guia passo a passo para Configuracao Restrita, caixas amplas para Areas de Risco/Fora de Area e restauracao de backup pelo seletor de arquivos.",
+  "versionCode": 30,
+  "versionName": "3.0",
+  "notes": "Corrige exportacao e restauracao de backups antigos (.json), adiciona permissao de instalacao automatica e melhora o guia de Configuracao Restrita.",
   "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/latest/SobraReal.apk"
 }
