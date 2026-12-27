@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "3.7",
-  "notes": "Versão unificada via BuildConfig, blindagem fixa de 3 chaves na tela inicial, piso R$ 4,50 anti-falso positivo e nome limpo SobraReal.",
-  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v3.7/SobraReal-Oficial.apk"
+  "versionCode": 38,
+  "versionName": "3.8",
+  "notes": "Banner de 18s sem reabertura repetida, aba Relatório visual com Detector de Bombas e Extrato em Cards, e botão de sugestões.",
+  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v3.8/SobraReal-Oficial.apk"
 }
