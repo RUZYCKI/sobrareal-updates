@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "3.8",
-  "notes": "Banner de 18s sem reabertura repetida, aba Relatório visual com Detector de Bombas e Extrato em Cards, e botão de sugestões.",
-  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v3.8/SobraReal-Oficial.apk"
+  "versionCode": 39,
+  "versionName": "3.9",
+  "notes": "Whitelist oficial de apps de corrida (zero leitura acidental), detector real de serviço vivo pós-atualização e gatilho rápido de 150ms.",
+  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v3.9/SobraReal-Oficial.apk"
 }
