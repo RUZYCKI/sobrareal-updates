@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "3.6",
-  "notes": "Leitura universal em todas as telas, layout Full Black com indicadores coloridos e alerta destacado para Area de Risco e Fora de Area.",
-  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v3.6/SobraReal-Oficial.apk"
+  "versionCode": 37,
+  "versionName": "3.7",
+  "notes": "Versão unificada via BuildConfig, blindagem fixa de 3 chaves na tela inicial, piso R$ 4,50 anti-falso positivo e nome limpo SobraReal.",
+  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v3.7/SobraReal-Oficial.apk"
 }
