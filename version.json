@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "4.0",
-  "notes": "Marco v4.0: OCR imediato no Radar (Tenho interesse), toque fácil com botão X no banner, aba Áreas repaginada, sub-filtros Boas/Bombas e download com porcentagem.",
-  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.0/SobraReal-Oficial.apk"
+  "versionCode": 41,
+  "versionName": "4.1",
+  "notes": "Leitura cirúrgica de card completo (fim do card fantasma na animação), captura de oferta flutuante por cima de WhatsApp/Waze e nome unificado SobraReal.",
+  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.1/SobraReal-Oficial.apk"
 }
