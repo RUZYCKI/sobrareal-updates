@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "4.1",
-  "notes": "Leitura cirúrgica de card completo (fim do card fantasma na animação), captura de oferta flutuante por cima de WhatsApp/Waze e nome unificado SobraReal.",
-  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.1/SobraReal-Oficial.apk"
+  "versionCode": 42,
+  "versionName": "4.2",
+  "notes": "Detector inteligente de leitor pausado após atualização e contraste aprimorado no alerta Fora de Área.",
+  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.2/SobraReal-Oficial.apk"
 }
