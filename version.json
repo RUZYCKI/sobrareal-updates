@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "4.4",
-  "notes": "Nova versão com melhorias gerais de compatibilidade e leitura de ofertas.",
-  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.4/SobraReal-Oficial.apk"
+  "versionCode": 45,
+  "versionName": "4.5",
+  "notes": "Fim do erro +30 min (Viagem longa), fim da oscilação de minutos e centavos, bloqueio real de card expirado, troca instantânea sem trava após auto-fechar, destaque vermelho em prejuízo fora de área e suporte claro a veículo elétrico.",
+  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.5/SobraReal-Oficial.apk"
 }
