@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "4.6",
-  "notes": "Precisão 99,9%+: ocultação invisível de 1 frame no print para leitura limpa em qualquer posição, arraste livre X/Y (celular e tablet), fechamento rápido em ~2,4s após o card sumir e motor 100% unificado.",
-  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.6/SobraReal-Oficial.apk"
+  "versionCode": 47,
+  "versionName": "4.7",
+  "notes": "Base estável restaurada com leitura universal sem amarras fixas, arraste livre X/Y (celular e tablet) e fechamento rápido ao sumir o card.",
+  "apkUrl": "https://github.com/RUZYCKI/sobrareal-updates/releases/download/v4.7/SobraReal-Oficial.apk"
 }
